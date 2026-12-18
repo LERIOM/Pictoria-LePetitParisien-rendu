@@ -90,6 +90,6 @@ Le négatif n° 302 figure dans l'inventaire mais son image est absente du lot l
 
 Le code, la méthode détaillée et une page web de relecture sont dans le dépôt du projet : https://github.com/LERIOM/Pictoria-LePetitParisien.
 
-Cette page de relecture : elle montre chaque négatif, la coupure du journal et la proposition, avec
+La page de relecture montre chaque négatif, la coupure du journal et la proposition, avec
 trois boutons (valider, corriger, rejeter), et reporte les décisions dans le tableur. Elle s'installe à partir du
 code du projet (section « Relire et confirmer » de son README).
